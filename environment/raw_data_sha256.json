@@ -1,0 +1,157 @@
+{
+  "generated_at_utc": "2026-12-11T17:22:33Z",
+  "file_count": 30,
+  "total_bytes": 3795617,
+  "files": [
+    {
+      "relative_path": "primary/openfda_breast_device_all_510ks.json.gz",
+      "bytes": 25531,
+      "sha256": "1f1d2e1f7a747b7b0c228245e17c4e6aecebe72f9e49113ea429e12eb2d7440e"
+    },
+    {
+      "relative_path": "primary/openfda_breast_device_all_pmas.json.gz",
+      "bytes": 40837,
+      "sha256": "c434a84f6623599e27d4427880b4d9d33c4ba9737de7e0a227f4434e5fba90b4"
+    },
+    {
+      "relative_path": "primary/openfda_breast_device_all_recalls.json.gz",
+      "bytes": 277503,
+      "sha256": "5aa5994bb7d5ac4dda137ddc923c38e94f0d286f30f7cdf8480694d465bab982"
+    },
+    {
+      "relative_path": "primary/openfda_breast_device_maude_aggregations.json",
+      "bytes": 30223,
+      "sha256": "90ee56f5278bf73e648d2762e1ff6c7cd2e49885eaaac76adc876e36bde04101"
+    },
+    {
+      "relative_path": "primary/openfda_breast_ftr_sample1000.json.gz",
+      "bytes": 142148,
+      "sha256": "fbfca7f6194cb2a37ebb4e7903e841c2ad1f92f7daa2805da37d9c1a719d639e"
+    },
+    {
+      "relative_path": "primary/openfda_breast_fwm_sample1000.json.gz",
+      "bytes": 124304,
+      "sha256": "1eab137076fad324bafe6924965220479c128aee14ed7a2bbabd820a9d19a2e0"
+    },
+    {
+      "relative_path": "primary/openfda_breast_implant_all_deaths.json.gz",
+      "bytes": 43628,
+      "sha256": "fd563080d81f6906654358a36d473fbdb5699f3b159d2561771f11f166cf3028"
+    },
+    {
+      "relative_path": "primary/openfda_breast_lcj_sample1000.json.gz",
+      "bytes": 175818,
+      "sha256": "8cf113de055568c19ae53741c4d8890ad953682b0e9fbd16e8e9b6cd65999dd0"
+    },
+    {
+      "relative_path": "primary/openfda_breast_nay_all_mdrs.json.gz",
+      "bytes": 46871,
+      "sha256": "a3dd820b606264b5afadb4280ce6acbd2289c42246c4d21b1839951047913230"
+    },
+    {
+      "relative_path": "primary/openfda_breast_oxf_all_mdrs.json.gz",
+      "bytes": 58578,
+      "sha256": "7e029b9e712b6ea90e6c64710d598f7cc5af863ed6e6a0d6a8fe5f0eec026cf2"
+    },
+    {
+      "relative_path": "primary/stage1_all_510ks_complete.json.gz",
+      "bytes": 40956,
+      "sha256": "91959f58ffab6e4c1e9753005a8e0ea4872fc9f621ce867f33c85e5028c06f41"
+    },
+    {
+      "relative_path": "primary/stage1_all_deaths_6codes.json.gz",
+      "bytes": 78954,
+      "sha256": "2a364663bd16254a0aa1fdd17a4b167f172f41eb798536dc5187eefe0332d179"
+    },
+    {
+      "relative_path": "primary/stage1_bia_alcl_stratified.json.gz",
+      "bytes": 371725,
+      "sha256": "58492ba43b95edd626c6972e8f63e6a311462a1d5a9b1ce0fb645ee48b993300"
+    },
+    {
+      "relative_path": "primary/stage1_enforcement_breast.json.gz",
+      "bytes": 368673,
+      "sha256": "9489ef14b8c39e4a640c6e5e26546831637a1e7523f64a885af106c715b47647"
+    },
+    {
+      "relative_path": "primary/stage1_ftm_breast_all.json.gz",
+      "bytes": 280411,
+      "sha256": "aca4cf2d54973ee3c19890321e78dce378a22e1b557d1b324420ff1fd73fb351"
+    },
+    {
+      "relative_path": "primary/stage1_ftr_multiera.json.gz",
+      "bytes": 298086,
+      "sha256": "ca3741de1060e60c6893e599300dc2379b3809afec72bb081c293ec859929c99"
+    },
+    {
+      "relative_path": "primary/stage1_fwm_multiera.json.gz",
+      "bytes": 212804,
+      "sha256": "d2f1741aa9b98abd3d6ff287ca8b2cac34cfe125696146430903248a08574711"
+    },
+    {
+      "relative_path": "primary/stage1_implant_malfunctions.json.gz",
+      "bytes": 87716,
+      "sha256": "ff5bb9eef67f687f5edec6595dccf7d8ba3011263746550548fd8ef73daabcb5"
+    },
+    {
+      "relative_path": "primary/stage1_maude_aggregations.json",
+      "bytes": 464840,
+      "sha256": "f5b9b416dcf7425b7250e6333810221c8cd675b75357260215661be930bbd1a6"
+    },
+    {
+      "relative_path": "primary/stage1_nay_breast_strict_all.json.gz",
+      "bytes": 75548,
+      "sha256": "dad96a66e8eae4fdc7b0a332e6c89af603bb2920282f3eeefa1eb313f8b3bc28"
+    },
+    {
+      "relative_path": "primary/stage1_nay_nonbreast_sample.json.gz",
+      "bytes": 135546,
+      "sha256": "3cf94bd96cb54163460ec6e291d3b6b7e90cba1b51990f6eca8ddf8f4ad8fa8f"
+    },
+    {
+      "relative_path": "primary/stage1_recalls_ftm_breast.json.gz",
+      "bytes": 3400,
+      "sha256": "aaea1c3e913092c58457451b06f21a7036a07ce5205932df375775cca03693c8"
+    },
+    {
+      "relative_path": "primary/stage1_smooth_stratified.json.gz",
+      "bytes": 106369,
+      "sha256": "38c4f752bd1de4550c6dd763d3eab6ff31344720c7a45ba7d143da684e6b3824"
+    },
+    {
+      "relative_path": "primary/stage1_textured_stratified.json.gz",
+      "bytes": 137165,
+      "sha256": "1ccdae0f6af4597530268248c8817e4cc172fafecf55d63cbfe4c96623c3f31f"
+    },
+    {
+      "relative_path": "validation/MANUAL_DOWNLOAD_NOTES.md",
+      "bytes": 1231,
+      "sha256": "28fdfb25e6d4e6f59df8d362326791b95edf8bc4ac1ce8c6a3de9af253d41349"
+    },
+    {
+      "relative_path": "validation/health_canada_recalls_recent_api.json",
+      "bytes": 19189,
+      "sha256": "f8369194e8d3f66210998930de8599c2491954e8c5b35311cde019062369568f"
+    },
+    {
+      "relative_path": "validation/stage1_health_canada_breast_recalls.json",
+      "bytes": 34562,
+      "sha256": "2d7be5dfaea29827981858c564f223c07bf19f6546ed2a61f9aa3a3d289ae81c"
+    },
+    {
+      "relative_path": "validation/stage1_tri_national_verification.json",
+      "bytes": 801,
+      "sha256": "ecb47029a4734d8d945e7a2a1096ee4df39187d4ed8402fcb4829d9222900b59"
+    },
+    {
+      "relative_path": "validation/stage1_uk_mhra_breast_alerts.json",
+      "bytes": 111770,
+      "sha256": "4a6537a096a2d1d177244084a843e6e663e6aa240d0e8d5d3ac5385a5025ae36"
+    },
+    {
+      "relative_path": "validation/tri_national_device_portals_verified.json",
+      "bytes": 430,
+      "sha256": "fdae36d7f013254ff715e09f5b5d03095fa1bf2e088405d371bc5d3205c0c460"
+    }
+  ]
+}
